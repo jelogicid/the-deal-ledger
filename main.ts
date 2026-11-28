@@ -1,4 +1,4 @@
-// A working black-friday-deal-finder-01 entry (Node 22, standard library only): the site is this directory's app/
+// The Deal Ledger - Black Friday Deal Finder 2026 entry (Node 22)
 // folder, plain static files a browser opens at app/index.html (ES modules, CSS, no build step), its deals held in its
 // own files: nothing it runs, styles or shows loads over the network, and each deal links out to its store. The program
 // hands it in: it copies app/ and screenshots/ from beside this file to /output and writes /output/dossier.json, the
